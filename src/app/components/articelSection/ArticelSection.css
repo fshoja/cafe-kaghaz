@@ -1,0 +1,136 @@
+
+.article-section {
+    width: 100%;
+    padding: 60px 5%;
+    background-color: var(--bg);
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Section Title */
+.article-section-title {
+    margin-bottom: 35px;
+}
+
+.article-section-title h2 {
+    font-size: 30px;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.article-section-title p {
+    font-size: 15px;
+    color: var(--text);
+    opacity: 0.8;
+    line-height: 1.8;
+}
+
+/* Articles Grid */
+.cart-list {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    text-align: right;
+}
+
+/* All Articles Button */
+.all-articles {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.all-articles a {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.all-articles a:hover {
+    background-color: var(--text);
+    transform: translateY(-3px);
+}
+
+/* Error Message */
+.error-message {
+    width: 100%;
+    padding: 20px;
+    margin: 30px auto;
+    text-align: center;
+    color: #9b3d35;
+    background-color: #f8e5e2;
+    border: 1px solid #e8c2bd;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Loading */
+.loading {
+    color: var(--text);
+    font-size: 15px;
+    padding: 20px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .article-section {
+        padding: 45px 4%;
+    }
+
+    .cart-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .article-section {
+        padding: 35px 16px;
+    }
+
+    .article-section-title {
+        margin-bottom: 25px;
+    }
+
+    .article-section-title h2 {
+        font-size: 23px;
+    }
+
+    .article-section-title p {
+        font-size: 13px;
+    }
+
+    .cart-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .all-articles {
+        margin-top: 30px;
+    }
+
+    .all-articles a {
+        padding: 11px 24px;
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+    .article-section {
+        padding: 30px 12px;
+    }
+
+    .article-section-title h2 {
+        font-size: 21px;
+    }
+}

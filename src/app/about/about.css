@@ -1,0 +1,134 @@
+
+.about-page {
+    width: 100%;
+    min-height: 80vh;
+    padding: 50px 8%;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* About Hero */
+.about-hero {
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    background-color: var(--card-bg);
+}
+
+.about-hero h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.about-hero p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* About Content */
+.about-content {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    line-height: 2.2;
+}
+
+.about-content h2,
+.about-mission h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+.about-content p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Mission */
+.about-mission {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    line-height: 2;
+}
+
+.about-mission p {
+    font-size: 17px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .about-page {
+        padding: 40px 6%;
+    }
+
+    .about-hero {
+        padding: 45px 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .about-page {
+        padding: 30px 16px;
+    }
+
+    .about-hero {
+        padding: 35px 15px;
+        margin-bottom: 30px;
+    }
+
+    .about-hero h1 {
+        font-size: 25px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+    .about-content {
+        margin-bottom: 30px;
+        line-height: 2;
+    }
+
+    .about-content h2,
+    .about-mission h2 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+        text-align: right;
+    }
+
+    .about-mission {
+        padding: 22px 18px;
+    }
+
+    .about-mission p {
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+    .about-page {
+        padding: 25px 12px;
+    }
+
+    .about-hero h1 {
+        font-size: 22px;
+    }
+
+    .about-content h2,
+    .about-mission h2 {
+        font-size: 19px;
+    }
+}

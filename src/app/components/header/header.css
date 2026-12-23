@@ -1,0 +1,138 @@
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background-color: var(--bg);
+    color: var(--text);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Logo */
+.cont {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    min-width: 180px;
+}
+
+.cont h1 {
+    font-size: 25px;
+    color: var(--primary);
+}
+
+.cont span {
+    font-size: 12px;
+    color: var(--text);
+}
+
+/* Navigation */
+.header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header nav a {
+    color: var(--text);
+    font-size: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: var(--primary);
+}
+
+/* Buttons */
+.header .btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header .btn button,
+.header .search-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background-color: var(--primary);
+    color: white;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header .btn button:hover,
+.header .search-link:hover {
+    opacity: 0.8;
+}
+
+.header .btn svg {
+    font-size: 20px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .cont {
+        align-items: center;
+        min-width: auto;
+        width: 100%;
+    }
+
+    .header nav {
+        width: 100%;
+        gap: 15px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .header {
+        flex-direction: column;
+        padding: 18px 12px;
+    }
+
+    .cont h1 {
+        font-size: 22px;
+    }
+
+    .header nav {
+        gap: 12px;
+    }
+
+    .header nav a {
+        font-size: 13px;
+    }
+
+    .header .btn {
+        justify-content: center;
+    }
+
+    .header .btn button,
+    .header .search-link {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+}
